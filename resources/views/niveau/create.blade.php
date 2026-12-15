@@ -6,6 +6,8 @@
     <title>ajouter un niveau</title>
 </head>
 <body>
+    // http://github.com/Marieaucrey/mon-projet
+    
    <h2>formulaire d'ajout niveau</h2> 
    <form action="{{route('niveau.store')}}" method="post">
     @csrf
